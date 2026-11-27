@@ -1,0 +1,23 @@
+# Datos (demasiado pesados para GitHub; ver data/README.md)
+*.csv
+*.zip
+data/*
+!data/README.md
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de trabajo
+*.pptx
+*.docx
+~$*
